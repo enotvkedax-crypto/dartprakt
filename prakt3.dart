@@ -1,4 +1,4 @@
-
+import 'package:characters/characters.dart';
 import 'dart:io';
 import 'dart:math';
 import 'dart:convert';
@@ -37,7 +37,7 @@ void main(){
     print("\nАнализ строки \"$complexEmoji\":");
     print("- 16-битных единиц: ${complexEmoji.length}");
     print("- Кодовых точек: ${complexEmoji.runes.length}");
-    print("- Реальных символов: ${complexEmoji.runes.length}");
+    print("- Реальных символов: ${complexEmoji.characters.length}");
        print("\nПодробный вывод юникода:");
     int counter = 1;
     for (int rune in complexEmoji.runes) {
@@ -50,3 +50,4 @@ void main(){
   }
   print("Спасибо, приходите снова!");
 }
+ 
